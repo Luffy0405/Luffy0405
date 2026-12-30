@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=36&duration=3000&pause=1000&color=7AA2F7&center=true&vCenter=true&repeat=true&width=560&height=80&lines=I'm+Mohit.;MERN+Stack+Developer;" alt="Animated typing header: I'm Mohit MERN Stack Developer." />
+<img src="assets/glitch-intro.svg" alt="I'm Mohit. MERN Stack Developer." />
 
 <img src="https://komarev.com/ghpvc/?username=Luffy0405&label=Profile+Views&color=BB9AF7&style=for-the-badge" alt="Profile views counter" />
 
