@@ -1,10 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Hi%2C%20I'm%20Mohit%20Gupta&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20MERN%20%26%20Next.js&descAlignY=60&descAlign=50" alt="Header" />
+# Hi, I'm Mohit Gupta 👋
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00D9FF&center=true&vCenter=true&width=750&lines=Full+Stack+Developer;Building+REST+APIs+with+Node.js+%26+Express;Crafting+UIs+with+React.js+%26+Next.js;Solving+DSA+problems+on+LeetCode" alt="Typing SVG" />
-</a>
+### Full Stack Developer | MERN Stack & Next.js
 
 <br/>
 
@@ -86,6 +84,6 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" alt="Footer" />
+<sub>Thanks for visiting my profile!</sub>
 
 </div>
