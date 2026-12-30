@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=34&duration=3500&pause=900&color=00D9FF&center=true&vCenter=true&multiline=true&repeat=true&width=900&height=110&lines=Hi+there,+I'm+Mohit+Gupta+%F0%9F%91%8B;Full+Stack+Developer+%7C+MERN+%26+Next.js;I+build+REST+APIs+and+clean+UIs" alt="Animated intro" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=36&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&repeat=true&width=520&height=70&lines=Mohit.;MERN+Stack+Developer" alt="Animated intro" />
 
 <img src="https://komarev.com/ghpvc/?username=Luffy0405&label=Profile+Views&color=00d9ff&style=for-the-badge" alt="Profile views" />
 
@@ -22,25 +22,10 @@
 
 ## 🧭 Who I am
 
-<table>
-<tr>
-<td width="60%">
-
 - 📍 **Jalandhar, Punjab, India**
-- 🎓 B.Tech Computer Science & Engineering, **Gurukul Kangri University** *(Aug 2024 – Present, CGPA 8.57 / 10)*
 - 💻 Full Stack Developer on the **MERN stack** and **Next.js**
 - 🔌 Building secure **RESTful APIs** with JWT authentication
 - 🧠 **500+** LeetCode problems solved, contest rating **1800+**
-- 🏆 Represented my college at the **Smart India Hackathon** internal round
-
-</td>
-<td align="center" width="40%">
-
-<img src="https://github-readme-stats.vercel.app/api?username=Luffy0405&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub stats" width="100%" />
-
-</td>
-</tr>
-</table>
 
 ---
 
@@ -48,7 +33,7 @@
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=js,typescript,python,java,cpp,react,redux,nextjs,nodejs,express,tailwind,mongodb,mysql,postgresql,redis,docker,aws,git,github,vscode&perline=7&theme=dark" alt="Tech stack icons" />
+<img src="https://skillicons.dev/icons?i=js,typescript,python,java,cpp,react,redux,nextjs,nodejs,express,tailwind,mongodb,mysql,postgresql,redis,docker,aws,git,github&perline=7&theme=dark" alt="Tech stack icons" />
 
 </div>
 
@@ -73,7 +58,7 @@
 `React` `Node.js` `Express` `LLM API`
 
 - VS Code-style in-browser editor
-- Flags bugs, security issues & optimizations
+- Flags bugs, security issues & optimization opportunities
 - PDF export, version comparison & interview mode
 
 [**View repo →**](https://github.com/Luffy0405/AI_Code_Reviewer)
@@ -97,8 +82,8 @@
 `Python` `Tkinter` `Cryptography`
 
 - Unlimited credentials behind one master password
-- Symmetric encryption, never stored in plaintext
-- Desktop app with a clean GUI
+- Symmetric encryption, so no credential is stored in plaintext
+- Desktop application built with Tkinter
 
 [**View repo →**](https://github.com/Luffy0405/Secure-pass-manager)
 
@@ -112,7 +97,7 @@
 
 <div align="center">
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Luffy0405&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+<img src="https://streak-stats.demolab.com/?user=Luffy0405&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 
 <br/><br/>
 
