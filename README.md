@@ -123,10 +123,8 @@ A desktop password manager that keeps credentials encrypted behind a master pass
 [![GitHub](https://img.shields.io/badge/GitHub-Luffy0405-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Luffy0405)
 [![Email](https://img.shields.io/badge/Email-mohit277441%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mohit277441@gmail.com)
 
-<!-- Add these once you have the links:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Add%20link-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
-[![LeetCode](https://img.shields.io/badge/LeetCode-Add%20link-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](YOUR_LEETCODE_URL)
--->
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Mohit%20Gupta-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohit-23d04/)
+[![LeetCode](https://img.shields.io/badge/LeetCode-Mohit0405-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Mohit0405/)
 
 <br/>
 
