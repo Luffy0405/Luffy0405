@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=36&duration=3000&pause=1000&color=7AA2F7&center=true&vCenter=true&repeat=true&width=560&height=80&lines=Mohit.;MERN+Stack+Developer;C%2B%2B+%26+DSA+Enthusiast" alt="Animated typing header: Mohit. MERN Stack Developer. C++ and DSA Enthusiast." />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=36&duration=3000&pause=1000&color=7AA2F7&center=true&vCenter=true&repeat=true&width=560&height=80&lines=I'm+Mohit.;MERN+Stack+Developer;" alt="Animated typing header: I'm Mohit MERN Stack Developer." />
 
 <img src="https://komarev.com/ghpvc/?username=Luffy0405&label=Profile+Views&color=BB9AF7&style=for-the-badge" alt="Profile views counter" />
 
@@ -48,9 +48,6 @@
 
 <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgresql,redis,git,github,vscode,docker,jupyter&perline=9&theme=dark" alt="Database and tool icons: MongoDB, MySQL, PostgreSQL, Redis, Git, GitHub, VS Code, Docker, Jupyter" />
 
-**AI / ML**
-
-<img src="https://skillicons.dev/icons?i=numpy,pandas,tensorflow&perline=3&theme=dark" alt="AI and ML icons: NumPy, Pandas, TensorFlow" />
 
 </div>
 
@@ -136,7 +133,6 @@ A desktop password manager that keeps credentials encrypted behind a master pass
 - Building full-stack applications
 - Exploring AI-powered applications
 - Learning about open-source contribution
-- Preparing for Google Summer of Code 2027
 
 ---
 
