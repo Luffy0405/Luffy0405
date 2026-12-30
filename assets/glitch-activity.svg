@@ -2,20 +2,20 @@
 
 <style>
   .base { fill: #C0CAF5; font-family: 'Fira Code', Consolas, 'Courier New', monospace; font-weight: 700; }
-  .a { fill: #BB9AF7; font-family: 'Fira Code', Consolas, 'Courier New', monospace; font-weight: 700; animation: glitchA 2.6s infinite steps(1); }
-  .b { fill: #7AA2F7; font-family: 'Fira Code', Consolas, 'Courier New', monospace; font-weight: 700; animation: glitchB 2.6s infinite steps(1); }
+  .a { fill: #BB9AF7; font-family: 'Fira Code', Consolas, 'Courier New', monospace; font-weight: 700; animation: glitchA 4s infinite steps(1); }
+  .b { fill: #7AA2F7; font-family: 'Fira Code', Consolas, 'Courier New', monospace; font-weight: 700; animation: glitchB 4s infinite steps(1); }
   @keyframes glitchA {
     0%, 86%, 100% { transform: translate(0, 0); opacity: 0; }
-    88% { transform: translate(-4px, 1px); opacity: .85; }
-    90% { transform: translate(3px, -1px); opacity: .85; }
-    92% { transform: translate(-2px, 0); opacity: .7; }
+    88% { transform: translate(-1.5px, 0); opacity: .4; }
+    90% { transform: translate(1px, 0); opacity: .35; }
+    92% { transform: translate(-0.5px, 0); opacity: .25; }
     94% { transform: translate(0, 0); opacity: 0; }
   }
   @keyframes glitchB {
     0%, 84%, 100% { transform: translate(0, 0); opacity: 0; }
-    86% { transform: translate(4px, 0); opacity: .8; }
-    89% { transform: translate(-3px, 1px); opacity: .8; }
-    91% { transform: translate(2px, -1px); opacity: .6; }
+    86% { transform: translate(1.5px, 0); opacity: .4; }
+    89% { transform: translate(-1px, 0); opacity: .35; }
+    91% { transform: translate(0.5px, 0); opacity: .25; }
     93% { transform: translate(0, 0); opacity: 0; }
   }
 </style>
