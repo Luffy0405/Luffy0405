@@ -14,7 +14,7 @@
 - 📍 Jalandhar, Punjab, India
 - 💻 Full Stack Developer on the **MERN stack** and **Next.js**
 - 🔌 Building secure **RESTful APIs** with JWT authentication
-- 🧠 **500+** LeetCode problems solved, contest rating **1800+**
+- 🧠 **200+** LeetCode problems solved, contest rating **1600+**
 - 🌱 Interests: DSA, backend engineering, AI/ML, open source
 
 ---
@@ -36,9 +36,6 @@
 <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgresql,redis,git,github,vscode,docker,jupyter&perline=9&theme=dark" alt="Database and tool icons: MongoDB, MySQL, PostgreSQL, Redis, Git, GitHub, VS Code, Docker, Jupyter" />
 
 
-</div>
-
-<p align="center"><sub>Also familiar with Matplotlib and Scikit-learn.</sub></p>
 
 ---
 
