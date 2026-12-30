@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="196" height="56" viewBox="0 0 196 56" role="img" aria-label="CONNECT">
+
+<style>
+  .base { fill: #C0CAF5; font-family: 'Fira Code', Consolas, 'Courier New', monospace; font-weight: 700; }
+  .a { fill: #BB9AF7; font-family: 'Fira Code', Consolas, 'Courier New', monospace; font-weight: 700; animation: glitchA 2.6s infinite steps(1); }
+  .b { fill: #7AA2F7; font-family: 'Fira Code', Consolas, 'Courier New', monospace; font-weight: 700; animation: glitchB 2.6s infinite steps(1); }
+  @keyframes glitchA {
+    0%, 86%, 100% { transform: translate(0, 0); opacity: 0; }
+    88% { transform: translate(-4px, 1px); opacity: .85; }
+    90% { transform: translate(3px, -1px); opacity: .85; }
+    92% { transform: translate(-2px, 0); opacity: .7; }
+    94% { transform: translate(0, 0); opacity: 0; }
+  }
+  @keyframes glitchB {
+    0%, 84%, 100% { transform: translate(0, 0); opacity: 0; }
+    86% { transform: translate(4px, 0); opacity: .8; }
+    89% { transform: translate(-3px, 1px); opacity: .8; }
+    91% { transform: translate(2px, -1px); opacity: .6; }
+    93% { transform: translate(0, 0); opacity: 0; }
+  }
+</style>
+
+  <text class="a" x="20" y="39.199999999999996" font-size="36">CONNECT</text>
+  <text class="b" x="20" y="39.199999999999996" font-size="36">CONNECT</text>
+  <text class="base" x="20" y="39.199999999999996" font-size="36">CONNECT</text>
+</svg>

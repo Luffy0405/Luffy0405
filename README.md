@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="assets/glitch-name.svg" alt="MOHIT GUPTA" />
+
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=36&duration=3000&pause=1000&color=7AA2F7&center=true&vCenter=true&repeat=true&width=560&height=80&lines=I'm+Mohit.;MERN+Stack+Developer;" alt="Animated typing header: I'm Mohit MERN Stack Developer." />
 
 <img src="https://komarev.com/ghpvc/?username=Luffy0405&label=Profile+Views&color=BB9AF7&style=for-the-badge" alt="Profile views counter" />
@@ -8,7 +10,11 @@
 
 ---
 
-## 🧭 About
+<div align="center">
+
+<img src="assets/glitch-about.svg" alt="ABOUT" />
+
+</div>
 
 **Who I am**
 - 📍 Jalandhar, Punjab, India
@@ -19,7 +25,11 @@
 
 ---
 
-## 🛠️ Tech Stack
+<div align="center">
+
+<img src="assets/glitch-stack.svg" alt="TECH STACK" />
+
+</div>
 
 <div align="center">
 
@@ -36,10 +46,13 @@
 <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgresql,redis,git,github,vscode,docker,jupyter&perline=9&theme=dark" alt="Database and tool icons: MongoDB, MySQL, PostgreSQL, Redis, Git, GitHub, VS Code, Docker, Jupyter" />
 
 
-
 ---
 
-## 🔥 Featured Projects
+<div align="center">
+
+<img src="assets/glitch-projects.svg" alt="FEATURED PROJECTS" />
+
+</div>
 
 <table>
 <tr>
@@ -90,7 +103,11 @@ A desktop password manager that keeps credentials encrypted behind a master pass
 
 ---
 
-## 📈 Coding Activity
+<div align="center">
+
+<img src="assets/glitch-activity.svg" alt="CODING ACTIVITY" />
+
+</div>
 
 <div align="center">
 
@@ -104,7 +121,11 @@ A desktop password manager that keeps credentials encrypted behind a master pass
 
 ---
 
-## 🎯 Currently Working On
+<div align="center">
+
+<img src="assets/glitch-working.svg" alt="CURRENTLY WORKING ON" />
+
+</div>
 
 - Improving Data Structures and Algorithms
 - Building full-stack applications
@@ -113,7 +134,11 @@ A desktop password manager that keeps credentials encrypted behind a master pass
 
 ---
 
-## 📫 Connect With Me
+<div align="center">
+
+<img src="assets/glitch-connect.svg" alt="CONNECT" />
+
+</div>
 
 <div align="center">
 
