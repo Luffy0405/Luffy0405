@@ -10,25 +10,12 @@
 
 ## 🧭 About
 
-<table>
-<tr>
-<td width="55%" valign="top">
-
 **Who I am**
 - 📍 Jalandhar, Punjab, India
 - 💻 Full Stack Developer on the **MERN stack** and **Next.js**
 - 🔌 Building secure **RESTful APIs** with JWT authentication
 - 🧠 **500+** LeetCode problems solved, contest rating **1800+**
 - 🌱 Interests: DSA, backend engineering, AI/ML, open source
-
-</td>
-<td width="45%" valign="top" align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=Luffy0405&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub statistics card" width="100%" />
-
-</td>
-</tr>
-</table>
 
 ---
 
@@ -110,18 +97,11 @@ A desktop password manager that keeps credentials encrypted behind a master pass
 
 <div align="center">
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Luffy0405&theme=tokyonight&hide_border=true" alt="GitHub contribution streak card" />
+<img src="https://streak-stats.demolab.com/?user=Luffy0405&theme=tokyonight&hide_border=true" alt="GitHub contribution streak card" />
 
 <br/><br/>
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=Luffy0405&theme=tokyo-night&hide_border=true&area=true" alt="GitHub activity graph" width="100%" />
-
-<br/><br/>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="dist/github-snake-dark.svg" />
-  <img src="dist/github-snake.svg" alt="Animated GitHub contribution snake" width="100%" />
-</picture>
 
 </div>
 
