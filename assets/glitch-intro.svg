@@ -19,7 +19,6 @@
     24% { transform: translate(0, 0); opacity: 0; }
   }
 </style>
-</style>
   <text class="a" x="20" y="60" font-size="40">I&#x27;m Mohit.</text>
   <text class="b" x="20" y="60" font-size="40">I&#x27;m Mohit.</text>
   <text class="base" x="20" y="60" font-size="40">I&#x27;m Mohit.</text>
